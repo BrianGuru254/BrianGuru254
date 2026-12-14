@@ -21,11 +21,8 @@ Brian Kiprop  ·  brianguru254
 
 ┌──(brianguru㉿dev)-[~]
 └─$ cat profile
-role  : Full-Stack Developer
-study : BSc Computer Technology
-uni   : Murang'a University of Technology
-focus : Software Engineering · Cybersecurity
-goal  : Deliver reliable technology that solves real problems
+Software Engineering · Cybersecurity
+Deliver reliable technology that solves real problems
 
 ┌──(brianguru㉿dev)-[~]
 └─$ cat stack
