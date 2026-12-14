@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=650&lines=Hi!+I'm+Brian+Kiprop+%F0%9F%91%8B;Full-Stack+Developer;Computer+Technology+Student;Building+Secure+Digital+Solutions" alt="Brian Kiprop - Full-Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=650&lines=Hi!+I'm+Brian+Kiprop+%F0%9F%91%8B;Full-Stack+Developer;Building+Secure+Digital+Solutions" alt="Brian Kiprop - Full-Stack Developer" />
 </p>
 
 <p align="center">
